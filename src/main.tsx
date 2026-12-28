@@ -1,7 +1,7 @@
-import { HashRouter } from "react-router-dom";
+import { HashRouter } from "react-router";
 import ReactDOM from "react-dom/client";
 import { ConfigProvider } from "antd";
-import nlNL from "antd/lib/locale/nl_NL";
+import nlNL from "antd/locale/nl_NL";
 import "bootstrap/dist/css/bootstrap.min.css";
 import React from "react";
 import * as serviceWorkerRegistration from "./serviceWorkerRegistration";

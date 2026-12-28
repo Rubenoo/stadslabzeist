@@ -1,7 +1,7 @@
 import { Row, Col } from "antd";
 import { SvgIcon } from "../../../common/SvgIcon";
 import { ContentBlockProps } from "../types";
-import { Fade } from "react-awesome-reveal";
+import { Reveal } from "react-awesome-reveal";
 import { RightBlockContainer, Content, ContentWrapper } from "./styles";
 
 const RightBlock = ({
@@ -22,7 +22,7 @@ const RightBlock = ({
       backgroundsvg={backgroundsvg}
       backgroundcolor={backgroundcolor}
     >
-      <Fade className="w-100" direction={fadeRight ? "right" : "left"}>
+      <Reveal className="w-100" from={fadeRight ? "right" : "left"}>
         <Row
           justify={person ? "space-around" : "space-between"}
           align={person ? "middle" : "top"}
@@ -50,7 +50,7 @@ const RightBlock = ({
             )}
           </Col>
         </Row>
-      </Fade>
+      </Reveal>
       {button}
     </RightBlockContainer>
   );
