@@ -1,5 +1,5 @@
 import { Suspense } from "react";
-import { Routes, Route } from "react-router-dom";
+import { Routes, Route } from "react-router";
 import Header from "../components/Header";
 import { Styles } from "../styles/styles";
 import React from "react";

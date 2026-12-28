@@ -1,6 +1,7 @@
 import { lazy, useState } from "react";
 import ReactFullpage from "@fullpage/react-fullpage";
 import Footer from "../../components/Footer";
+import { swipePastText } from "../../common/utils/swipePastText";
 import HoeDoenWijDat from "./HoeDoenWijDat";
 import VoorWie from "./VoorWie";
 import Toolbox from "./Toolbox";
@@ -30,7 +31,7 @@ const Home = () => {
           render={() => {
             return (
               <>
-                <div id="fullpage-wrapper">
+                <div id="fullpage-wrapper" {...swipePastText}>
                   <div className="section vh-100">
                     <HoeDoenWijDat />
                   </div>

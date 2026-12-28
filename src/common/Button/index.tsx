@@ -1,6 +1,6 @@
 import { StyledButton } from "./styles";
 import { ButtonProps } from "../types";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 
 export const Button = ({
   backgroundcolor,

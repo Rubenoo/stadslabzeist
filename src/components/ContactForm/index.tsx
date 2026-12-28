@@ -1,5 +1,5 @@
 import { Row, Col } from "antd";
-import { Zoom } from "react-awesome-reveal";
+import { Reveal } from "react-awesome-reveal";
 import { ContactProps, ValidationTypeProps } from "./types";
 import { useForm } from "../../common/utils/useForm";
 import validate from "../../common/utils/validationRules";
@@ -17,9 +17,9 @@ const Contact = ({ title, content, id }: ContactProps) => {
   const ValidationType = ({ type }: ValidationTypeProps) => {
     const ErrorMessage = errors[type];
     return (
-      <Zoom direction="left">
+      <Reveal from={{ opacity: 0 }}>
         <Span erros={errors[type]}>{ErrorMessage}</Span>
-      </Zoom>
+      </Reveal>
     );
   };
   return (

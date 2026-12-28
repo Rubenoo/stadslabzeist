@@ -9,7 +9,7 @@ export const useForm = (validate: any) => {
 
   const openNotificationWithIcon = () => {
     notification["success"]({
-      message: "Success",
+      title: "Success",
       description: "Je bericht is verzonden!",
     });
   };

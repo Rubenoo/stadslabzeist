@@ -1,5 +1,5 @@
 import { Row, Col } from "antd";
-import { Slide } from "react-awesome-reveal";
+import { Reveal } from "react-awesome-reveal";
 import { Button } from "../../common/Button";
 import { MiddleBlockSection, Content, ContentWrapper } from "./styles";
 
@@ -32,10 +32,9 @@ const MiddleBlock = ({
       backgroundsvg={backgroundsvg}
       backgroundcolor={backgroundcolor}
     >
-      <Slide
-        triggerOnce
+      <Reveal
         delay={300}
-        direction="up"
+        from="bottom"
         className={fullBackground ? "h-100 w-100" : "d-flex align-items-center"}
       >
         <Row justify="center" align="middle" id={id}>
@@ -51,7 +50,7 @@ const MiddleBlock = ({
             </Col>
           </ContentWrapper>
         </Row>
-      </Slide>
+      </Reveal>
     </MiddleBlockSection>
   );
 };

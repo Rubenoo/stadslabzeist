@@ -12,7 +12,7 @@ import {
   Outline,
   Span,
 } from "./styles";
-import { useLocation } from "react-router-dom";
+import { useLocation } from "react-router";
 
 const Header = () => {
   const [open, setVisibility] = useState(false);
