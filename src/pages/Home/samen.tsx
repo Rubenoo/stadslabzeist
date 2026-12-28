@@ -23,9 +23,9 @@ const Samen = () => {
       secondContent={
         <SecondContentContainer
           top={"7vh"}
-          className="h-100 d-flex flex-column align-items-start align-items-lg-end scrollable"
+          className="h-100 d-flex flex-column align-items-start align-items-lg-end"
         >
-          <P style={{ color: "#1B3888" }}>
+          <P className="scrollable" style={{ color: "#1B3888" }}>
             Hallo! Welkom bij Stadslab Zeist. Ons doel is om van Zeist een
             inclusieve, creatieve en duurzame plaats te maken om te leven, zijn
             en ondernemen. Wij zijn een beweging van stadmakers. Een stadmaker
