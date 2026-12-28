@@ -4,7 +4,6 @@ import { ConfigProvider } from "antd";
 import nlNL from "antd/locale/nl_NL";
 import "bootstrap/dist/css/bootstrap.min.css";
 import React from "react";
-import * as serviceWorkerRegistration from "./serviceWorkerRegistration";
 
 import Router from "./router";
 
@@ -21,4 +20,3 @@ ReactDOM.createRoot(document.getElementById("root")!).render(
     <App />
   </React.StrictMode>,
 );
-serviceWorkerRegistration.register();

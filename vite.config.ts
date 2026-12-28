@@ -24,27 +24,8 @@ export default defineConfig({
       srcDir: "src",
       filename: "service-worker.ts",
       strategies: "injectManifest",
-      injectManifest: {
-        swDest: "dist/service-worker.js",
-      },
-      manifest: {
-        name: "Stadslab Zeist",
-        short_name: "Stadslab",
-        description: "Stadslab Zeist",
-        theme_color: "#000000",
-        icons: [
-          {
-            src: "img/logo.png",
-            sizes: "192x192",
-            type: "image/png",
-          },
-          {
-            src: "img/logo.png",
-            sizes: "512x512",
-            type: "image/png",
-          },
-        ],
-      },
+      // The app uses public/manifest.json, linked in index.html.
+      manifest: false,
     }),
   ],
 });
