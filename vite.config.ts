@@ -1,6 +1,5 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
-import path from "path";
 import svgr from "vite-plugin-svgr";
 import { VitePWA } from "vite-plugin-pwa";
 
@@ -11,11 +10,6 @@ export default defineConfig({
     // react-fullpage, react-multi-carousel and react-countup only ship CommonJS
     // builds, whose default import is not unwrapped by Vite 8 without this.
     inconsistentCjsInterop: true,
-  },
-  resolve: {
-    alias: {
-      "~bootstrap": path.resolve(__dirname, "node_modules/bootstrap"),
-    },
   },
   plugins: [
     react(),
