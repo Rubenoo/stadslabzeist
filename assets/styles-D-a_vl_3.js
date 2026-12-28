@@ -1,4 +1,4 @@
-import{h as e}from"./index-C_hYcw5r.js";const o=e("h1")`
+import{o as e}from"./index-BwEAYy0n.js";var t=e(`h1`)`
   font-size: 80px;
   font-family: Neue Haas Black;
   color: #1b3888 !important;
@@ -6,7 +6,7 @@ import{h as e}from"./index-C_hYcw5r.js";const o=e("h1")`
   @media screen and (min-width: 992px) {
     font-size: 145px;
   }
-`,a=e("h1")`
+`,n=e(`h1`)`
   font-size: 55px;
   font-family: Neue Haas Bold;
   color: #e4e4e4;
@@ -14,7 +14,7 @@ import{h as e}from"./index-C_hYcw5r.js";const o=e("h1")`
   @media screen and (min-width: 992px) {
     font-size: 130px;
   }
-`,t=e("h1")`
+`,r=e(`h1`)`
   font-size: 55px;
   font-family: Neue Haas Black;
   color: #e4e4e4;
@@ -22,7 +22,7 @@ import{h as e}from"./index-C_hYcw5r.js";const o=e("h1")`
   @media screen and (min-width: 992px) {
     font-size: 130px;
   }
-`,i=e("p")`
+`,i=e(`p`)`
   font-size: 22px;
   font-family: Neue Haas Medium;
   color: #1b3888;
@@ -32,4 +32,4 @@ import{h as e}from"./index-C_hYcw5r.js";const o=e("h1")`
   @media screen and (min-width: 992px) {
     font-size: 35px;
   }
-`;export{o as H,i as P,a,t as b};
+`;export{i,r as n,n as r,t};

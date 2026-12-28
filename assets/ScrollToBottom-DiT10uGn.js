@@ -1,8 +1,8 @@
-import{h as r,j as i,S as t}from"./index-C_hYcw5r.js";const e=r("div")`
+import{a,n,o as t}from"./index-BwEAYy0n.js";var r=t(`div`)`
   padding: 10px;
   position: fixed;
   right: 30px;
-  bottom: 50%;
+  bottom: 5%;
   z-index: 10;
   cursor: pointer;
   background: rgb(241, 242, 243);
@@ -10,10 +10,9 @@ import{h as r,j as i,S as t}from"./index-C_hYcw5r.js";const e=r("div")`
   align-items: center;
   border-radius: 4px;
   transition: all 0.3s ease-in-out;
-  visibility: ${o=>o.show?"visible":"hidden"};
-  opacity: ${o=>o.show?"1":"0"};
+  visibility: ${a=>a.show?`visible`:`hidden`};
+  opacity: ${a=>a.show?`1`:`0`};
   display: flex;
-
   &:hover,
   &:active,
   &:focus {
@@ -23,4 +22,4 @@ import{h as r,j as i,S as t}from"./index-C_hYcw5r.js";const e=r("div")`
   @media screen and (max-width: 1240px) {
     background: rgb(241, 242, 243, 0.5);
   }
-`,n=o=>i.jsx(e,{onClick:()=>window.fullpage_api.moveTo(1),show:o.show,children:i.jsx(t,{src:"scroll-top.svg",width:"20px",height:"20px"})});export{n as default};
+`,i=a(),e=a=>i.jsx(r,{onClick:()=>window.fullpage_api.moveTo(6),show:a.show,children:i.jsx(n,{src:`scroll-down-double.svg`,width:`20px`,height:`20px`})});export{e as default};

@@ -1,4 +1,4 @@
-import{h as t}from"./index-C_hYcw5r.js";const o=t("p")`
+import{o}from"./index-BwEAYy0n.js";var t,n={onTouchStart:o=>{let n=o.target.closest(`.scrollable`);t=n?{y:o.touches[0].clientY,atTop:n.scrollTop<=1,atBottom:n.scrollTop+n.clientHeight>=n.scrollHeight-1}:void 0},onTouchEnd:o=>{if(!t)return;let n=t.y-o.changedTouches[0].clientY;n>50&&t.atBottom&&window.fullpage_api.moveSectionDown(),n<-50&&t.atTop&&window.fullpage_api.moveSectionUp()}},r=o(`p`)`
   font-size: 18px;
   white-space: pre-wrap;
   font-family: Neue Haas Medium;
@@ -11,7 +11,7 @@ import{h as t}from"./index-C_hYcw5r.js";const o=t("p")`
     max-height: 100%;
     overflow-y: hidden;
   }
-`,i=t("h1")`
+`,i=o(`h1`)`
   font-size: 58px;
   white-space: nowrap;
   color: #1b3888;
@@ -20,7 +20,7 @@ import{h as t}from"./index-C_hYcw5r.js";const o=t("p")`
     font-size: 100px;
     text-align: start;
   }
-`,r=t("h1")`
+`,a=o(`h1`)`
   font-size: 58px;
   white-space: nowrap;
   color: #1b3888;
@@ -30,25 +30,25 @@ import{h as t}from"./index-C_hYcw5r.js";const o=t("p")`
     font-size: 100px;
     text-align: center;
   }
-`,a=t("div")`
+`,e=o(`div`)`
   display: flex;
   align-items: center;
   justify-content: center;
   aspect-ratio: 1/1;
 
-  ${e=>e.backgroundcolor&&"box-shadow: "+e.backgroundcolor+" 0px 5px 15px;"}
+  ${o=>o.backgroundcolor&&`box-shadow: `+o.backgroundcolor+` 0px 5px 15px;`}
 
-  ${e=>e.backgroundcolor&&"border: 1px "+e.backgroundcolor+";"}
+  ${o=>o.backgroundcolor&&`border: 1px `+o.backgroundcolor+`;`}
 
-  ${e=>e.backgroundsvg&&"background-image: url(/img/svg/"+e.backgroundsvg+"); background-size: cover;"}
-`,c=t("h3")`
+  ${o=>o.backgroundsvg&&`background-image: url(/img/svg/`+o.backgroundsvg+`); background-size: cover;`}
+`,s=o(`h3`)`
   font-size: 24px;
   text-align: center;
-  ${e=>e.textcolor?"color: "+e.textcolor+";":"color: #E4E4E4;"}
+  ${o=>o.textcolor?`color: `+o.textcolor+`;`:`color: #E4E4E4;`}
   @media screen and (min-width: 992px) {
     font-size: 35px;
   }
-`,s=t("section")`
+`,c=o(`section`)`
   background-image: url(/img/svg/Website-Achtergrond-roze-wit.svg);
   background-size: cover;
   text-align: center;
@@ -57,4 +57,4 @@ import{h as t}from"./index-C_hYcw5r.js";const o=t("p")`
   flex-direction: column;
   align-content: center;
   justify-content: center;
-`;export{a as C,i as H,o as P,c as a,s as b,r as c};
+`;export{r as a,a as i,i as n,c as o,s as r,n as s,e as t};
