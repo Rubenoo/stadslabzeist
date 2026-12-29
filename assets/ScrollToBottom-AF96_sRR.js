@@ -1,4 +1,4 @@
-import{a,n,o as t}from"./index-BwEAYy0n.js";var r=t(`div`)`
+import{a,n,o as t}from"./index-TmqSs1I7.js";var r=t(`div`)`
   padding: 10px;
   position: fixed;
   right: 30px;

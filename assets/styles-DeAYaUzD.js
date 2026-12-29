@@ -1,4 +1,4 @@
-import{o as e}from"./index-BwEAYy0n.js";var t=e(`h1`)`
+import{o as e}from"./index-TmqSs1I7.js";var t=e(`h1`)`
   font-size: 80px;
   font-family: Neue Haas Black;
   color: #1b3888 !important;

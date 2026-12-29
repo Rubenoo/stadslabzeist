@@ -1,4 +1,4 @@
-import{a,ft as t,o}from"./index-BwEAYy0n.js";var r=o(`button`)`
+import{a,ft as t,o}from"./index-TmqSs1I7.js";var r=o(`button`)`
   background: ${a=>a.backgroundcolor||`#1B3888`};
   color: ${a=>a.textcolor||`#E4E4E4`};
   font-weight: 700;

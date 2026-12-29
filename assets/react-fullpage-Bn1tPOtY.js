@@ -1,4 +1,4 @@
-import{t as e}from"./rolldown-runtime-BLXQ4ufn.js";import{o as t,pt as n}from"./index-BwEAYy0n.js";var r=t(`section`)`
+import{t as e}from"./rolldown-runtime-BLXQ4ufn.js";import{o as t,pt as n}from"./index-TmqSs1I7.js";var r=t(`section`)`
   position: relative;
   ${e=>e.backgroundcolor&&`background-color: `+e.backgroundcolor+`;`}
   ${e=>e.backgroundsvg&&`background-image: url(/img/svg/`+e.backgroundsvg+`); background-size: cover;`}

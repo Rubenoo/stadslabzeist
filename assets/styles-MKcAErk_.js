@@ -1,4 +1,4 @@
-import{o}from"./index-BwEAYy0n.js";var t,n={onTouchStart:o=>{let n=o.target.closest(`.scrollable`);t=n?{y:o.touches[0].clientY,atTop:n.scrollTop<=1,atBottom:n.scrollTop+n.clientHeight>=n.scrollHeight-1}:void 0},onTouchEnd:o=>{if(!t)return;let n=t.y-o.changedTouches[0].clientY;n>50&&t.atBottom&&window.fullpage_api.moveSectionDown(),n<-50&&t.atTop&&window.fullpage_api.moveSectionUp()}},r=o(`p`)`
+import{o}from"./index-TmqSs1I7.js";var t,n={onTouchStart:o=>{let n=o.target.closest(`.scrollable`);t=n?{y:o.touches[0].clientY,atTop:n.scrollTop<=1,atBottom:n.scrollTop+n.clientHeight>=n.scrollHeight-1}:void 0},onTouchEnd:o=>{if(!t)return;let n=t.y-o.changedTouches[0].clientY;n>50&&t.atBottom&&window.fullpage_api.moveSectionDown(),n<-50&&t.atTop&&window.fullpage_api.moveSectionUp()}},r=o(`p`)`
   font-size: 18px;
   white-space: pre-wrap;
   font-family: Neue Haas Medium;
