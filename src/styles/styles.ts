@@ -150,6 +150,14 @@ export const Styles = createGlobalStyle`
       color: white;
     }
     
+    /* Without this, each browser's own button styling decides where the arrow sits */
+    .react-multiple-carousel__arrow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+    }
+
     .footer-padding{
         @media only screen and (max-width: 1024px) {
             padding-bottom: 150px;
